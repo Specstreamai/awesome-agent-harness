@@ -29,6 +29,7 @@ A curated, implementation-first list of **agent harness engineering** resources,
 - [Introducing Agent Executor, Google’s distributed Agent Runtime](https://cloud.google.com/blog/products/ai-machine-learning/agent-executor-googles-distributed-agent-runtime/): Google's distributed agent runtime design for durable execution, event-log snapshots, secure isolation, session consistency, reconnection, and trajectory branching.
 - [Building a safe, effective sandbox to enable Codex on Windows](https://openai.com/index/building-codex-windows-sandbox/): OpenAI's implementation report on enforcing filesystem and network boundaries for Codex on Windows with restricted tokens, SIDs, and a dedicated command runner.
 - [Running Codex safely at OpenAI](https://openai.com/index/running-codex-safely/): OpenAI's operational blueprint for governing Codex with sandbox and approval policies, network controls, managed identity, configuration, telemetry, and audit trails.
+- [SpecStream](https://specstream.ai): Live web data engine with 173 MCP tools, cited search, and clean page extraction for AI agents.
 
 ## Contents
 
